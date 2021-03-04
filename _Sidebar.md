@@ -15,8 +15,8 @@
 * [Storage](./Deep-Dive/Storage.md)
 
 ## Tools
-* [kubectl](./Tools/kubectl.md)
-* [Helm](./Tools/Helm.md)
+* [kubectl](./Tools/kubectl)
+* [Helm](./Tools/Helm)
 * [Lens](./Tools-➢-Lens)
 
 ## Examples
