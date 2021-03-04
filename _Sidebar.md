@@ -3,11 +3,11 @@
 * [Hyper-V](./Prerequisites/Hyper-V.md)
 * [WSL](./Prerequisites/WSL.md)
 
-## Building
-* [Virtual Switch](./Building/Virtual-Switch.md)
-* [DHCP/DNS Server](./Building/DHCP-DNS-Server.md)
-* [VM Template](./Building/VM-Template.md)
-* [Cluster](./Building/Cluster.md)
+## [Building](./building)
+* [Virtual Switch](./Building#virtual-switch)
+* [DHCP/DNS Server](./Building#dhcpdns-server)
+* [VM Template](./Building#vm-template)
+* [Cluster](./Building#cluster)
 
 ## Deep Dive
 * [Nodes](./Deep-Dive/Nodes.md)
