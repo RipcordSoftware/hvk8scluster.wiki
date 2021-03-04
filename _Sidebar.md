@@ -17,7 +17,7 @@
 ## Tools
 * [kubectl](./Tools/kubectl.md)
 * [Helm](./Tools/Helm.md)
-* [Lens](./Tools/Lens.md)
+* [Lens](./Tools-➢-Lens)
 
 ## Examples
 * [Apache](./Examples/Apache.md)
