@@ -10,7 +10,7 @@ Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser
 ```
 When prompted accept the change.
 
-> The PowerShell console window is very basic. Microsoft have released [Terminal][msterm] which is a much better option. You can download an install it from [here][msterm-download].
+> The PowerShell console window is very basic. Microsoft have released [Terminal][msterm] which is a much better option. You can download and install it from [here][msterm-download].
 
 ### SSH
 The latest version of Windows ships with `ssh` which we'll need to create the cluster. You can make sure it is installed opening a PowerShell console window as Administrator and running:
@@ -38,6 +38,8 @@ git clone https://github.com/RipcordSoftware/hvk8scluster.git
 ```
 The repository will be cloned into the current console directory. If this is not the correct place you can move it using Windows Explorer.
 
+> [Visual Studio Code][vscode] is a great developer editing tool which makes working with git repositories and PowerShell script files much easier. You can install it on your system for a better overview of the project and all its files.
+
 ## Hyper-V
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
 
@@ -48,3 +50,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit am
 [msterm-download]:https://github.com/microsoft/terminal/releases
 [ssh-keypair]:https://www.ssh.com/ssh/public-key-authentication
 [git]:https://git-scm.com/
+[vscode]:https://code.visualstudio.com/
