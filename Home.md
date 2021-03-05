@@ -8,6 +8,13 @@
 
 When your cluster is up and running you can use standard Kubernetes tools like [kubectl][kubectl] and [Helm][helm] to check the status and install and manage applications.
 
+## What you'll need
+You'll need a Windows computer with at least 16GB of RAM and 128GB disk space free. You'll also need administrator rights in order to install the Windows components we'll need to spin up the cluster.
+
+You don't need a good handle on Kubrenetes but it will help troubleshooting once you are up and running. All you need to do is follow the instructions in this wiki and you should be good.
+
+Check out the [prerequisites](./Prerequisites) to get started.
+
 [ps]:https://docs.microsoft.com/en-us/powershell/
 [calico]:https://docs.projectcalico.org/getting-started/kubernetes/
 [metallb]:https://metallb.universe.tf/
@@ -15,8 +22,3 @@ When your cluster is up and running you can use standard Kubernetes tools like [
 [nginx]:https://github.com/kubernetes/ingress-nginx
 [kubectl]:https://kubernetes.io/docs/tasks/tools/
 [helm]:https://helm.sh/
-
-## What you'll need
-You'll need a Windows computer with at least 16GB of RAM and 128GB disk space free. You'll also need administrator rights in order to install the Windows components we'll need to spin up the cluster.
-
-You don't need a good handle on Kubrenetes but it will help troubleshooting once you are up and running. All you need to do is follow the instructions in this wiki and you should be good.
