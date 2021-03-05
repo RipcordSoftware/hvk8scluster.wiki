@@ -4,6 +4,7 @@
 * [WSL](./Prerequisites#WSL)
 
 ## [Building](./Building)
+* [Debian Preseed](./Building#debian-preseed-isos)
 * [Virtual Switch](./Building#virtual-switch)
 * [DHCP/DNS Server](./Building#dhcpdns-server)
 * [VM Template](./Building#vm-template)
