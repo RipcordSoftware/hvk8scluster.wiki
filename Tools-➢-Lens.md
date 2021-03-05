@@ -1,1 +1,0 @@
-[[/images/lens/lens-pods.png|Lens display default pods]]

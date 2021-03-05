@@ -1,0 +1,8 @@
+## kubectl
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+
+## Helm
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+
+## Lens
+[[/images/lens/lens-pods.png|Lens display default pods]]

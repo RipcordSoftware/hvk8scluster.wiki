@@ -1,24 +1,24 @@
-## Prerequisites
-* [Windows](./Prerequisites/Windows.md)
-* [Hyper-V](./Prerequisites/Hyper-V.md)
-* [WSL](./Prerequisites/WSL.md)
+## [Prerequisites](./Prerequisites)
+* [Windows](./Prerequisites#Windows)
+* [Hyper-V](./Prerequisites#Hyper-V)
+* [WSL](./Prerequisites#WSL)
 
-## [Building](./building)
+## [Building](./Building)
 * [Virtual Switch](./Building#virtual-switch)
 * [DHCP/DNS Server](./Building#dhcpdns-server)
 * [VM Template](./Building#vm-template)
 * [Cluster](./Building#cluster)
 
-## Deep Dive
-* [Nodes](./Deep-Dive/Nodes.md)
-* [Networking](./Deep-Dive/Networking.md)
-* [Storage](./Deep-Dive/Storage.md)
+## [Deep Dive](./Deep-Dive)
+* [Nodes](./Deep-Dive#Nodes)
+* [Networking](./Deep-Dive#Networking)
+* [Storage](./Deep-Dive#Storage)
 
-## Tools
-* [kubectl](./Tools/kubectl)
-* [Helm](./Tools/Helm)
-* [Lens](./Tools-➢-Lens)
+## [Tools](./Tools)
+* [kubectl](./Tools#kubectl)
+* [Helm](./Tools#Helm)
+* [Lens](./Tools#Lens)
 
-## Examples
-* [Apache](./Examples/Apache.md)
-* [PostgreSQL](./Examples/PostgreSQL.md)
+## [Examples](./Examples)
+* [Apache](./Examples#Apache)
+* [PostgreSQL](./Examples#PostgreSQL)
