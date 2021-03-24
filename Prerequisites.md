@@ -54,7 +54,12 @@ After rebooting you can check that Hyper-V is installed correctly by running `Hy
 > Hyper-V requires a computer with Intel VT-X or AMD-V available and enabled. If Hyper-V fails to start VMs you may find the setting has not been enabled. Typically you will find the setting in your computer's BIOS. If you are not sure how to change your computer's configuration you should search the internet for information on your computer model.
 
 ## WSL
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+`hvk8scluster` takes a standard [Debian][debian] ISO and installs software required for both Docker and Kubernetes. In order to create the customized image on Windows we need to install [Windows Subsystem for Linux][wsl] (WSL). If you already have WSL1 installed you can skip this step.
+
+You should execute the script `src\host\install-wsl.ps1` from an Administrator PowerShell console window, once completed your computer will need to restart.
+
+## What's Next
+Good news, you can now start your cluster [build](./Building).
 
 [msterm]:https://www.howtogeek.com/673729/heres-why-the-new-windows-10-terminal-is-amazing/
 [msterm-download]:https://github.com/microsoft/terminal/releases
@@ -63,3 +68,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit am
 [vscode]:https://code.visualstudio.com/
 [hyper-v]:https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview
 [powershell-admin]:https://stackoverflow.com/questions/7690994/running-a-command-as-administrator-using-powershell
+[wsl]:https://docs.microsoft.com/en-us/windows/wsl/about
+[debian]:https://www.debian.org/distrib/
