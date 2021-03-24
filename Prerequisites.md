@@ -41,7 +41,17 @@ The repository will be cloned into the current console directory. If this is not
 > [Visual Studio Code][vscode] is a great developer editing tool which makes working with git repositories and PowerShell script files much easier. You can install it on your system for a better overview of the project and all its files.
 
 ## Hyper-V
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+[Hyper-V][hyper-v] is Microsoft's virtualization software for Windows. `hvk8sclsuter` will install and configure Kubernetes on a set of Debian VMs under Hyper-V. If you do not already have Hyper-V and its management tools installed then you should run `src\host\install-hyper-v.ps1` from an [Administration][powershell-admin] PowerShell console.
+
+> Your computer will require a reboot in order to complete the installation. This can be disabled by using the `-disableRestart` parameter or by pressing CTRL-C when prompted.
+
+In order to create VMs and perform other tasks in Hyper-V you will need to be granted rights by Windows. The `install-hyper-v.ps1` script will automatically add the current user to the `Hyper-V Administrators` Windows group. You can suppress this action by providing the `-disableGroupAdd` parameter to the script.
+
+After rebooting you can check that Hyper-V is installed correctly by running `Hyper-V Manager` from the Windows Start Menu. You should see something like the screenshot below.
+
+[[/images/hyper-v/Hyper-V Manager - Empty.png|Hyper-V Manager after a new install]]
+
+> Hyper-V requires a computer with Intel VT-X or AMD-V available and enabled. If Hyper-V fails to start VMs you may find the setting has not been enabled. Typically you will find the setting in your computer's BIOS. If you are not sure how to change your computer's configuration you should search the internet for information on your computer model.
 
 ## WSL
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
@@ -51,3 +61,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit am
 [ssh-keypair]:https://www.ssh.com/ssh/public-key-authentication
 [git]:https://git-scm.com/
 [vscode]:https://code.visualstudio.com/
+[hyper-v]:https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview
+[powershell-admin]:https://stackoverflow.com/questions/7690994/running-a-command-as-administrator-using-powershell
