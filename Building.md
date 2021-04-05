@@ -31,7 +31,16 @@ The `build.ps1` script launches the WSL/Ubuntu distribution you have previously 
 ## DHCP/DNS Server
 __Requires: [Virtual Switch](#virtual-switch), [Preseed](#debian-preseed-isos)__
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+The Hyper-V virtual network provides NAT services for our Kubernetes nodes but it does not provide DHCP or DNS services. We therefore need to create a VM on the virtual network to provide those services. Execute the following in a PowerShell command prompt window:
+
+```pwsh
+cd src/src/hyper-v
+.\install-dhcp-dns-vm.ps1 -removeVm -removeVhd
+```
+
+The command should run as follows:
+
+[![asciicast](https://asciinema.org/a/nxLz2D8MbptMienV2b4vbzTJH.svg)](https://asciinema.org/a/nxLz2D8MbptMienV2b4vbzTJH?autoplay=1)
 
 ## VM Template
 __Requires: [DHCP/DNS](#dhcpdns-server)__
