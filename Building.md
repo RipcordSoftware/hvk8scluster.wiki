@@ -16,7 +16,17 @@ If you look in Windows Network Connections you will see the new Kubernetes netwo
 ## Debian Preseed ISOs
 __Requires: [WSL](./Prerequisites#WSL)__
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+Debian 10 is used as a DHCP/DNS sever and the control plane and node base image. We will build two images from [preseed][debian-preseed] configuration files, these can be found in `src/hyper-v/debian-image`. Start a PowerShell command prompt window and run the following:
+
+```pwsh
+cd src/hyper-v/debian-image
+.\build.ps1 preseed-dhcp-dns.cfg
+.\build.ps1 preseed-hvk8s.cfg
+```
+
+The `build.ps1` script launches the WSL/Ubuntu distribution you have previously installed and then creates custom ISO files which we will use to create our VMs on Hyper-V.
+
+> The preseed ISO images are written to `bin/isos` under the repository root directory. They are excluded from source control via the `.gitignore` file.
 
 ## DHCP/DNS Server
 __Requires: [Virtual Switch](#virtual-switch), [Preseed](#debian-preseed-isos)__
@@ -34,3 +44,4 @@ __Requires: [Template](#vm-template)__
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
 
 [hyper-v-switch]:https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v-virtual-switch/hyper-v-virtual-switch
+[debian-preseed]:https://wiki.debian.org/DebianInstaller/Preseed
