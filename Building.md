@@ -16,7 +16,7 @@ If you look in Windows Network Connections you will see the new Kubernetes netwo
 ## Debian Preseed ISOs
 __Requires: [WSL](./Prerequisites#WSL)__
 
-Debian 10 is used as a DHCP/DNS sever and the control plane and node base image. We will build two images from [preseed][debian-preseed] configuration files, these can be found in `src/hyper-v/debian-image`. Start a PowerShell command prompt window and run the following:
+Debian 10 is used as a DHCP/DNS server and the control plane/node base image. We will build two images from [preseed][debian-preseed] configuration files, these can be found in `src/hyper-v/debian-image`. Start a PowerShell command prompt window and run the following:
 
 ```pwsh
 cd src/hyper-v/debian-image
@@ -40,12 +40,22 @@ cd src/src/hyper-v
 
 The command should run as follows:
 
-[![asciicast](https://asciinema.org/a/nxLz2D8MbptMienV2b4vbzTJH.svg)](https://asciinema.org/a/nxLz2D8MbptMienV2b4vbzTJH?autoplay=1)
+[![asciicast](https://asciinema.org/a/UnjjUazEQQOpr6DpIjwsRx1uR.svg)](https://asciinema.org/a/UnjjUazEQQOpr6DpIjwsRx1uR?autoplay=1)
+
+> The `-removeVm` and `-removeVhd` arguments remove any VM or disk artifacts from previous cluster installs. If you system is clean you don't need them, however it is good idea to include them
+> in this script and elsewhere to make sure you get a fresh VM or image build.
 
 ## VM Template
 __Requires: [DHCP/DNS](#dhcpdns-server)__
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
+With an active DHCP/DNS server and a bootable preseed image we can create the VM template image which is the base image for our clusters control plane and worker nodes. Run the following script:
+
+```pwsh
+cd src/src/hyper-v
+.\build-k8s-vm-template.ps1 -removeVhd -removeVm -removeVmTemplate
+```
+
+
 
 ## Cluster
 __Requires: [Template](#vm-template)__
