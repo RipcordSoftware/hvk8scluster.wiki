@@ -64,5 +64,7 @@ __Requires: [Template](#vm-template)__
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
 
+[![asciicast](https://asciinema.org/a/jiS7BBeM8hyazbC6sF4Pg9Iz7.svg)](https://asciinema.org/a/jiS7BBeM8hyazbC6sF4Pg9Iz7?autoplay=1)
+
 [hyper-v-switch]:https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v-virtual-switch/hyper-v-virtual-switch
 [debian-preseed]:https://wiki.debian.org/DebianInstaller/Preseed
