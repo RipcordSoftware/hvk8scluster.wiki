@@ -55,7 +55,9 @@ cd src/src/hyper-v
 .\build-k8s-vm-template.ps1 -removeVhd -removeVm -removeVmTemplate
 ```
 
+The command should run as follows:
 
+[![asciicast](https://asciinema.org/a/wNMCQ8rMDGtrbknJS0j0ei1KA.svg)](https://asciinema.org/a/wNMCQ8rMDGtrbknJS0j0ei1KA?autoplay=1)
 
 ## Cluster
 __Requires: [Template](#vm-template)__
