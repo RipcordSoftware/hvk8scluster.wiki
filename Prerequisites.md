@@ -41,7 +41,7 @@ The repository will be cloned into the current console directory. If this is not
 > [Visual Studio Code][vscode] is a great developer editing tool which makes working with git repositories and PowerShell script files much easier. You can install it on your system for a better overview of the project and all its files.
 
 ## Hyper-V
-[Hyper-V][hyper-v] is Microsoft's virtualization software for Windows. `hvk8sclsuter` will install and configure Kubernetes on a set of Debian VMs under Hyper-V. If you do not already have Hyper-V and its management tools installed then you should run `src\host\install-hyper-v.ps1` from an [Administration][powershell-admin] PowerShell console.
+[Hyper-V][hyper-v] is Microsoft's virtualization software for Windows. `hvk8scluster` will install and configure Kubernetes on a set of Debian VMs under Hyper-V. If you do not already have Hyper-V and its management tools installed then you should run `src\host\install-hyper-v.ps1` from an [Administration][powershell-admin] PowerShell console.
 
 > Your computer will require a reboot in order to complete the installation. This can be disabled by using the `-disableRestart` parameter or by pressing CTRL-C when prompted.
 
