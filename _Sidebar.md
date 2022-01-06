@@ -7,7 +7,7 @@
 
 ## [Building](./Building)
 * [Virtual Switch](./Building#virtual-switch)
-* [Debian Preseed](./Building#debian-preseed-isos)
+* [Preseed ISOs](./Building#preseed-isos)
 * [DHCP/DNS Server](./Building#dhcpdns-server)
 * [VM Template](./Building#vm-template)
 * [Cluster](./Building#cluster)
@@ -25,3 +25,4 @@
 ## [Examples](./Examples)
 * [Apache](./Examples#Apache)
 * [PostgreSQL](./Examples#PostgreSQL)
+* [Microsoft IIS](./Examples#Microsoft-IIS)

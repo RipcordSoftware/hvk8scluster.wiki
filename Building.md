@@ -13,7 +13,10 @@ If you look in Windows Network Connections you will see the new Kubernetes netwo
 
 [[/images/hyper-v/Windows Network Connections.png|Windows Network Connections showing the Kubernetes network]]
 
-## Debian Preseed ISOs
+## Preseed ISOs
+`hvk8sctl` takes standard Debian and Windows ISO files and customizes them with the software required to run Kubernetes
+
+### Debian
 __Requires: [WSL](./Prerequisites#WSL)__
 
 Debian 10 is used as a DHCP/DNS server and the control plane/node base image. We will build two images from [preseed][debian-preseed] configuration files, these can be found in `src/hyper-v/debian-image`. Start a PowerShell command prompt window and run the following:
@@ -29,12 +32,12 @@ The `build.ps1` script launches the WSL/Ubuntu distribution you have previously 
 > The preseed ISO images are written to `bin/isos` under the repository root directory. They are excluded from source control via the `.gitignore` file.
 
 ## DHCP/DNS Server
-__Requires: [Virtual Switch](#virtual-switch), [Preseed](#debian-preseed-isos)__
+__Requires: [Virtual Switch](#virtual-switch), [Preseed](#preseed-isos)__
 
 The Hyper-V virtual network provides NAT services for our Kubernetes nodes but it does not provide DHCP or DNS services. We therefore need to create a VM on the virtual network to provide those services. Execute the following in a PowerShell command prompt window:
 
 ```pwsh
-cd src/src/hyper-v
+cd src/hyper-v
 .\install-dhcp-dns-vm.ps1 -removeVm -removeVhd
 ```
 
@@ -51,7 +54,7 @@ __Requires: [DHCP/DNS](#dhcpdns-server)__
 With an active DHCP/DNS server and a bootable preseed image we can create the VM template image which is the base image for our clusters control plane and worker nodes. Run the following script:
 
 ```pwsh
-cd src/src/hyper-v
+cd src/hyper-v
 .\build-k8s-vm-template.ps1 -removeVhd -removeVm -removeVmTemplate
 ```
 
