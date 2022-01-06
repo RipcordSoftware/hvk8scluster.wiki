@@ -1,8 +1,9 @@
-`hvk8scluster` is a set of [PowerShell][ps] scripts for Windows 10 and Server 2016+. These scripts will configure your host computer and create a full-fat multi-node Kubernetes cluster which can be used much like a cloud providers.
+`hvk8scluster` is a set of [PowerShell][ps] scripts for Windows 10 and Server 2016+. These scripts will configure your host computer and create a full-fat multi-node multi-OS Kubernetes cluster which can be used much like a cloud providers.
 
 ### Supported Features:
-* One or more nodes, networked with [Flannel][flannel] or [Calico][calico]
-* Block storage by [Rook/Ceph][rook]
+* Up to 10 Linux and/or 10 Windows nodes
+* Networking with [Flannel][flannel] or [Calico][calico]
+* Block, object and file storage by [Rook/Ceph][rook]
 * Load Balancer by [MetalLB][metallb]
 * Ingress by [nginx][nginx]
 
