@@ -9,7 +9,7 @@
 * [Virtual Switch](./Building#virtual-switch)
 * [Preseed ISOs](./Building#preseed-isos)
 * [DHCP/DNS Server](./Building#dhcpdns-server)
-* [VM Template](./Building#vm-template)
+* [VM Templates](./Building#vm-templates)
 * [Cluster](./Building#cluster)
 
 ## [Deep Dive](./Deep-Dive)

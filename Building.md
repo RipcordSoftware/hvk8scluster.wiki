@@ -62,8 +62,11 @@ The command should run as follows:
 > The `-removeVm` and `-removeVhd` arguments remove any VM or disk artifacts from previous cluster installs. If you system is clean you don't need them, however it is good idea to include them
 > in this script and elsewhere to make sure you get a fresh VM or image build.
 
-## VM Template
-__Requires: [DHCP/DNS](#dhcpdns-server)__
+## VM Templates
+`hvk8scluster` uses VM [template][hyper-v-template] images to speed up the process of cluster building. The images are built from the preseed ISOs created in previous sections. If you have not created the ISO images you should do so now.
+
+### Debian
+__Requires: [DHCP/DNS](#dhcpdns-server), [Preseed](#preseed-isos)__
 
 With an active DHCP/DNS server and a bootable preseed image we can create the VM template image which is the base image for our clusters control plane and worker nodes. Run the following script:
 
@@ -76,14 +79,25 @@ The command should run as follows:
 
 [![asciicast](https://asciinema.org/a/wNMCQ8rMDGtrbknJS0j0ei1KA.svg)](https://asciinema.org/a/wNMCQ8rMDGtrbknJS0j0ei1KA?autoplay=1)
 
+### Windows
+__Requires: [DHCP/DNS](#dhcpdns-server), [Preseed](#preseed-isos)__
+
+With an active DHCP/DNS server and a bootable preseed image we can create the Windows VM template image which is the base image for our clusters worker nodes. Run the following script:
+
+```pwsh
+cd src/hyper-v
+.\build-k8s-win-vm-template.ps1 -removeVhd -removeVm -removeVmTemplate
+```
+
 ## Cluster
-__Requires: [Template](#vm-template)__
+__Requires: [Template](#vm-templates)__
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit amet justo pellentesque vestibulum. Morbi ut enim at diam egestas laoreet. Sed tristique laoreet ipsum, nec convallis lectus rhoncus in. Cras iaculis magna non accumsan finibus. Etiam vulputate porta tellus dapibus rhoncus. Suspendisse posuere tempus enim sit amet venenatis. Nullam nec purus tincidunt, ultrices lorem nec, consectetur lacus. In at nunc a nisl commodo bibendum. Suspendisse sit amet arcu ultricies, vestibulum orci placerat, tristique lectus. Nullam a lacinia massa, at gravida felis. Duis accumsan, mi ut iaculis gravida, sem arcu placerat nisl, at cursus purus erat in lorem. Sed vehicula, lorem ac mollis auctor, sapien leo faucibus purus, eget consectetur nulla dui nec mauris.
 
 [![asciicast](https://asciinema.org/a/jiS7BBeM8hyazbC6sF4Pg9Iz7.svg)](https://asciinema.org/a/jiS7BBeM8hyazbC6sF4Pg9Iz7?autoplay=1)
 
 [hyper-v-switch]:https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v-virtual-switch/hyper-v-virtual-switch
+[hyper-v-template]:https://docs.microsoft.com/en-us/system-center/vmm/library-vm-templates?view=sc-vmm-2019
 [debian-preseed]:https://wiki.debian.org/DebianInstaller/Preseed
 [windows-server-core]:https://docs.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core
 [windows-server-default-version]:https://github.com/RipcordSoftware/hvk8scluster/blob/main/src/hyper-v/win-image/build.sh#L4
