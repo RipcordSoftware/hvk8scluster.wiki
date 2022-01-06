@@ -14,7 +14,7 @@ If you look in Windows Network Connections you will see the new Kubernetes netwo
 [[/images/hyper-v/Windows Network Connections.png|Windows Network Connections showing the Kubernetes network]]
 
 ## Preseed ISOs
-`hvk8sctl` takes standard Debian and Windows ISO files and customizes them with the software required to run Kubernetes
+`hvk8scluster` takes standard Debian and Windows ISO files and customizes them with the software required to run Kubernetes. The Debian ISO is included in the `hvk8scluster` repository, the Windows Server ISO must be downloaded directly from Microsoft.
 
 ### Debian
 __Requires: [WSL](./Prerequisites#WSL)__
@@ -28,6 +28,20 @@ cd src/hyper-v/debian-image
 ```
 
 The `build.ps1` script launches the WSL/Ubuntu distribution you have previously installed and then creates custom ISO files which we will use to create our VMs on Hyper-V.
+
+> The preseed ISO images are written to `bin/isos` under the repository root directory. They are excluded from source control via the `.gitignore` file.
+
+### Windows
+__Requires: [WSL](./Prerequisites#WSL)__
+
+Windows Server [Core][windows-server-core] is included in the standard Windows Server ISO that you must download from Microsoft if you wish to run Windows nodes in Kubernetes. `hvk8scluster` updates the ISO adding software required to run Kubernetes on Windows (e.g Docker, kubelet, etc).
+
+Before downloading the Windows Server ISO check the default [version][windows-server-default-version] required by `hvk8scluster`. You can use a different version of the ISO file if required. The ISO file must be placed in the `src/iso` directory. Start a PowerShell command prompt window and run the following:
+
+```pwsh
+cd src/hyper-v/win-image
+.\build.ps1
+```
 
 > The preseed ISO images are written to `bin/isos` under the repository root directory. They are excluded from source control via the `.gitignore` file.
 
@@ -71,3 +85,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dictum sit am
 
 [hyper-v-switch]:https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v-virtual-switch/hyper-v-virtual-switch
 [debian-preseed]:https://wiki.debian.org/DebianInstaller/Preseed
+[windows-server-core]:https://docs.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core
+[windows-server-default-version]:https://github.com/RipcordSoftware/hvk8scluster/blob/main/src/hyper-v/win-image/build.sh#L4
